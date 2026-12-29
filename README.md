@@ -10,7 +10,7 @@
 Hyper Blog 2027 - blogging, SEO and content creation tools - 2027 edition.
 
 ## Repositories
-- [Hyper-ProWritingAid-2027](https://github.com/Hyper-Blog-2027/Hyper-ProWritingAid-2027)
+- [Hyper-ProWritingAid-Premium-2027](https://github.com/Hyper-Blog-2027/Hyper-ProWritingAid-Premium-2027)
 - [Hyper-Surfer-SEO-2027](https://github.com/Hyper-Blog-2027/Hyper-Surfer-SEO-2027)
 
 ## Contacts
